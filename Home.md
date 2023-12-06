@@ -1,5 +1,3 @@
-# Welcome to the GroveStreams api-examples wiki!
-
 This repository contains GroveStreams API code examples.
 
 
