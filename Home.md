@@ -1,6 +1,6 @@
 # Welcome to the GroveStreams api-examples wiki!
 
-GroveStreams is using the api-examples repository for coding examples of using the GroveStreams API.
+This repository contains GroveStreams API code examples.
 
 
 ## # MQTT Examples:
